@@ -1,62 +1,39 @@
-## Descripción de la aplicación
+# Proyecto Clima de Chile
 
-Weather Chile App es una aplicación frontend de clima desarrollada con HTML5, Bootstrap 5, JavaScript y SASS. La temática de la aplicación está centrada en distintas ciudades y zonas representativas de Chile, mostrando información climática actual y pronósticos semanales.
+Aplicación web desarrollada con HTML, CSS, JavaScript y Bootstrap que muestra información climática de distintas ciudades de Chile utilizando datos climáticos obtenidos desde la API Open-Meteo.
 
-La aplicación permite visualizar el clima de ciudades como Santiago, Valparaíso, Iquique, Arica, Temuco, Chiloé y Punta Arenas mediante cards dinámicas y vistas de detalle.
+## Características
 
-## Modelado de datos
+- Consumo de datos climáticos desde API Open-Meteo.
+- Uso de Fetch API.
+- Uso de async/await.
+- Visualización de clima actual.
+- Pronóstico semanal.
+- Vista de detalle por ciudad.
+- Estadísticas climáticas.
+- Manipulación dinámica del DOM con JavaScript.
 
-La aplicación utiliza un arreglo principal llamado `lugares`, donde cada elemento corresponde a una ciudad o localidad.
+## Tecnologías utilizadas
 
-Cada lugar contiene información como:
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript ES6+
+- Open-Meteo API
 
-- Nombre
-- Imagen
-- Temperatura actual
-- Estado climático actual
-- Humedad
-- Viento
-- Pronóstico semanal
+## Ejecución
 
-El pronóstico semanal se modela mediante un arreglo de objetos, donde cada objeto representa un día de la semana con:
+1. Clonar o descargar el proyecto.
+2. Abrir la carpeta en Visual Studio Code.
+3. Ejecutar con Live Server.
+4. Navegar por la vista principal y la vista detalle.
 
-- Día
-- Temperatura mínima
-- Temperatura máxima
-- Estado climático
+## API utilizada
 
-Ejemplo:
+Open-Meteo
 
-```javascript
-{
-  dia: "Lunes",
-  min: 18,
-  max: 24,
-  estado: "Soleado"
-}
+https://open-meteo.com/
 
 ## Repositorio GitHub
 
 https://github.com/davidparadarcl/weather-frontend-m5.git
-
-```
-
-## Actualización de la aplicación
-
-En esta versión se actualizó la lógica de la app de clima para trabajar con JavaScript moderno.
-
-### Cambios principales
-
-- Se incorporó una clase `WeatherApp` para organizar la lógica principal.
-- Los datos climáticos ahora se cargan desde un archivo JSON usando `fetch`.
-- Se utiliza `async/await` para manejar la carga de datos.
-- Se calculan estadísticas semanales como temperatura mínima, máxima y promedio.
-- Se generan alertas climáticas según temperatura, lluvia o viento.
-
-### Datos
-
-Los datos se encuentran en:
-
-```text
-assets/js/clima.json
-```
